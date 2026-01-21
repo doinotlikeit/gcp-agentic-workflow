@@ -1,0 +1,107 @@
+# Operating System Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+*.swp
+*.swo
+*~
+
+# Environment Variables
+.env
+.env.local
+.env.*.local
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+.project
+.classpath
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# ADK Root Agent (Java/Maven)
+adk-root-agent/target/
+adk-root-agent/.mvn/
+adk-root-agent/mvnw
+adk-root-agent/mvnw.cmd
+*.class
+*.jar
+!adk-root-agent/.mvn/wrapper/maven-wrapper.jar
+
+# MCP Hotel Tools (Java/Maven)
+mcp-hotel-tools/target/
+mcp-hotel-tools/.mvn/
+mcp-hotel-tools/mvnw
+mcp-hotel-tools/mvnw.cmd
+!mcp-hotel-tools/.mvn/wrapper/maven-wrapper.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+hs_err_pid*
+
+# Angular Frontend (Angular/Node)
+angular-frontend/node_modules/
+angular-frontend/dist/
+angular-frontend/.angular/
+angular-frontend/.sass-cache/
+angular-frontend/connect.lock
+angular-frontend/coverage/
+angular-frontend/libpeerconnection.log
+angular-frontend/npm-debug.log
+angular-frontend/yarn-error.log
+angular-frontend/testem.log
+angular-frontend/typings/
+angular-frontend/.npm
+angular-frontend/.eslintcache
+angular-frontend/.stylelintcache
+
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+lerna-debug.log*
+pids
+*.pid
+*.seed
+*.pid.lock
+
+# Build outputs
+build/
+out/
+tmp/
+temp/
+
+# Docker
+.docker/
+docker-compose.override.yml
+
+# Certificates and Keys
+*.pem
+*.key
+*.crt
+*.p12
+*.jks
+credentials.json
+
+# Generated files
+generated/
+.cache/
+
+# Test coverage
+coverage/
+.nyc_output/
+
+# Misc
+.vscode-test

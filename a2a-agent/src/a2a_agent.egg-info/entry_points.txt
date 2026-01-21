@@ -1,0 +1,2 @@
+[console_scripts]
+a2a-agent = a2a_agent.agent:main
